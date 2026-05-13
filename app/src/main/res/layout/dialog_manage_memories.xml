@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#050112">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌟 Hướng dẫn sử dụng Thiên Hà Ký Ức"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="• Chạm vào ngôi sao: Xem ký ức đã lưu\n• Giữ vào ngôi sao: Thêm/thay đổi ảnh ký ức\n• Giữ vào tiêu đề: Quản lý tất cả ký ức"
+        android:textColor="#B0BEC5"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mỗi ngôi sao có thể chứa một bức ảnh kỷ niệm của riêng bạn."
+        android:textColor="#B0BEC5"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:fontStyle="italic" />
+
+</LinearLayout>

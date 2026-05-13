@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Thân gấu bông -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M100,60 C140,60 160,80 160,120 C160,160 140,180 100,180 C60,180 40,160 40,120 C40,80 60,60 100,60 Z"/>
+    
+    <!-- Đầu gấu bông -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M100,10 m30,0 a30,30 0 1,1 -60,0 a30,30 0 1,1 60,0"/>
+    
+    <!-- Tai trái -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M70,15 m15,0 a15,15 0 1,1 -30,0 a15,15 0 1,1 30,0"/>
+    
+    <!-- Tai phải -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M130,15 m15,0 a15,15 0 1,1 -30,0 a15,15 0 1,1 30,0"/>
+    
+    <!-- Mắt trái -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M85,32 m3,0 a3,3 0 1,1 -6,0 a3,3 0 1,1 6,0"/>
+    
+    <!-- Mắt phải -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M115,32 m3,0 a3,3 0 1,1 -6,0 a3,3 0 1,1 6,0"/>
+    
+    <!-- Mũi -->
+    <path
+        android:fillColor="#AD1457"
+        android:pathData="M100,42 L95,47 L100,50 L105,47 Z"/>
+    
+    <!-- Miệng trái -->
+    <path
+        android:fillColor="#AD1457"
+        android:pathData="M100,50 Q90,55 85,50"
+        android:strokeWidth="2"
+        android:strokeColor="#AD1457"/>
+    
+    <!-- Miệng phải -->
+    <path
+        android:fillColor="#AD1457"
+        android:pathData="M100,50 Q110,55 115,50"
+        android:strokeWidth="2"
+        android:strokeColor="#AD1457"/>
+    
+    <!-- Tay trái -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M60,80 m20,0 a20,20 0 1,1 -40,0 a20,20 0 1,1 40,0"/>
+    
+    <!-- Tay phải -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M140,80 m20,0 a20,20 0 1,1 -40,0 a20,20 0 1,1 40,0"/>
+    
+    <!-- Chân trái -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M80,142 m18,0 a18,18 0 1,1 -36,0 a18,18 0 1,1 36,0"/>
+    
+    <!-- Chân phải -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M120,142 m18,0 a18,18 0 1,1 -36,0 a18,18 0 1,1 36,0"/>
+    
+    <!-- Bụng (màu nhạt hơn) -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M75,95 Q100,80 125,95 Q130,110 125,125 Q100,140 75,125 Q70,110 75,95 Z"/>
+    
+    <!-- Tim trên bụng -->
+    <path
+        android:fillColor="#AD1457"
+        android:pathData="M100,105 C95,100 85,100 85,110 C85,120 100,130 100,130 C100,130 115,120 115,110 C115,100 105,100 100,105 Z"/>
+</vector>

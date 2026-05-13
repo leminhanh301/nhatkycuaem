@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">nhatkycuaem</string>
+    <string name="btn_back">Trở về</string>
+    <string name="black_hole_title">HỐ ĐEN TÂM TRẠNG</string>
+    <string name="black_hole_desc">Hãy trút bỏ mọi muộn phiền vào hư vô.\nChúng sẽ tan biến vĩnh viễn vào vũ trụ.</string>
+    <string name="hint_negative_thought">Viết những gánh nặng của bạn vào đây...</string>
+    <string name="btn_vanish">GIẢI PHÓNG TÂM HỒN</string>
+</resources>

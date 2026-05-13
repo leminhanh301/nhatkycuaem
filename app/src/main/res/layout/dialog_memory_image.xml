@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#050112">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarMemory"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@android:drawable/ic_menu_close_clear_cancel"
+        app:navigationIconTint="#FFFFFF"
+        app:title="Ký Ức"
+        app:titleTextColor="#FFFFFF" />
+
+    <ImageView
+        android:id="@+id/ivMemory"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_margin="16dp"
+        android:scaleType="centerCrop"
+        android:background="#1F0B3D"
+        android:contentDescription="Ảnh kỷ niệm" />
+
+    <TextView
+        android:id="@+id/tvMemoryDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="Ký ức đẹp từ quá khứ"
+        android:textColor="#B0BEC5"
+        android:textSize="14sp"
+        android:gravity="center" />
+
+</LinearLayout>

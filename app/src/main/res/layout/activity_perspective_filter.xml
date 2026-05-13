@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarFilter"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="Bộ Lọc Góc Nhìn"
+        app:titleTextColor="#FFD700"
+        app:navigationIcon="@android:drawable/ic_menu_revert"
+        app:navigationIconTint="#FFD700" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hãy trung thực với cảm xúc của bạn"
+                android:textColor="#888888"
+                android:gravity="center"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Bước 1 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="#1E1E1E"
+                app:cardCornerRadius="16dp"
+                android:layout_marginBottom="16dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1. Suy nghĩ tiêu cực của bạn là gì?"
+                        android:textColor="#FFD700"
+                        android:textStyle="bold" />
+                    <EditText
+                        android:id="@+id/etNegative"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="VD: Mình là kẻ thất bại..."
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#444444"
+                        android:background="@android:color/transparent"
+                        android:layout_marginTop="8dp"
+                        android:importantForAutofill="no"
+                        android:inputType="textMultiLine" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Bước 2 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="#1E1E1E"
+                app:cardCornerRadius="16dp"
+                android:layout_marginBottom="16dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2. Bằng chứng thực tế chống lại nó?"
+                        android:textColor="#FFD700"
+                        android:textStyle="bold" />
+                    <EditText
+                        android:id="@+id/etEvidence"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="VD: Mình từng vượt qua kỳ thi khó..."
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#444444"
+                        android:background="@android:color/transparent"
+                        android:layout_marginTop="8dp"
+                        android:importantForAutofill="no"
+                        android:inputType="textMultiLine" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Bước 3 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="#1E1E1E"
+                app:cardCornerRadius="16dp"
+                android:layout_marginBottom="32dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3. Bạn sẽ nói gì với một người bạn thân?"
+                        android:textColor="#FFD700"
+                        android:textStyle="bold" />
+                    <EditText
+                        android:id="@+id/etAdvice"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Hãy bao dung với chính mình..."
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#444444"
+                        android:background="@android:color/transparent"
+                        android:layout_marginTop="8dp"
+                        android:importantForAutofill="no"
+                        android:inputType="textMultiLine" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFilterAction"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="TÁI CẤU TRÚC TƯ DUY"
+                android:backgroundTint="#FFD700"
+                android:textColor="#000000"
+                app:cornerRadius="30dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

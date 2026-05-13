@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Vầng sáng ngoài cùng -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="100dp"
+                android:startColor="#4D673AB7"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+    <!-- Quầng sáng trung tâm -->
+    <item android:top="20dp" android:bottom="20dp" android:left="20dp" android:right="20dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="60dp"
+                android:startColor="#99000000"
+                android:centerColor="#CC311B92"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+    <!-- Lõi đen -->
+    <item android:top="45dp" android:bottom="45dp" android:left="45dp" android:right="45dp">
+        <shape android:shape="oval">
+            <solid android:color="#FF000000" />
+        </shape>
+    </item>
+</layer-list>

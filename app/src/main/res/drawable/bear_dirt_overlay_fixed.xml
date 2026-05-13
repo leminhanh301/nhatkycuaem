@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Vết bẩn 1 - Bùn đất -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#8D6E63" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    
+    <!-- Vết bẩn 2 - Bụi bẩn -->
+    <item android:top="10dp" android:left="20dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#6D4C41" />
+            <corners android:radius="15dp" />
+        </shape>
+    </item>
+    
+    <!-- Vết bẩn 3 - Đốm bẩn -->
+    <item android:top="25dp" android:left="5dp">
+        <shape android:shape="oval">
+            <solid android:color="#5D4037" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</layer-list>

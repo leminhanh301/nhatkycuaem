@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#DBF3D9"> <!-- Nền cỏ -->
+
+    <!-- Cấu trúc Con Đường Nhựa -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/roadBase"
+        android:layout_width="100dp"
+        android:layout_height="180dp"
+        app:cardBackgroundColor="#455A64"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- Vạch kẻ đường đứt đoạn -->
+            <View
+                android:layout_width="4dp"
+                android:layout_height="match_parent"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/road_line" />
+
+            <!-- Đường nối phía trên -->
+            <View
+                android:id="@+id/viewTopLine"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:layout_alignParentTop="true" />
+
+            <!-- Điểm mốc mục tiêu -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMarker"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_centerInParent="true"
+                app:cardBackgroundColor="#FFD600"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="6dp"
+                app:strokeColor="#FFFFFF"
+                app:strokeWidth="3dp">
+                <TextView
+                    android:id="@+id/tvMarkerIcon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="📍"
+                    android:textSize="18sp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Đường nối phía dưới -->
+            <View
+                android:id="@+id/viewBottomLine"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Thẻ nội dung (Bảng chỉ dẫn) -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardGoalContent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="4dp"
+        app:layout_constraintBottom_toBottomOf="@id/roadBase"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/roadBase"
+        app:layout_constraintTop_toTopOf="@id/roadBase"
+        android:layout_marginHorizontal="16dp"
+        app:strokeWidth="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvGoalTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:text="Mục tiêu"
+                android:textColor="#263238"
+                android:textSize="15sp" />
+
+            <CheckBox
+                android:id="@+id/cbGoalStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:buttonTint="#FFD600" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/tvTreeDecor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌳"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

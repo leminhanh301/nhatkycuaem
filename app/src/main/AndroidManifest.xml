@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Nhatkycuaem">
+        
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:label="Đăng ký" />
+            
+        <activity
+            android:name=".DiaryCoverActivity"
+            android:exported="false"
+            android:label="Bìa Nhật Ký" />
+            
+        <activity
+            android:name=".AddEntryActivity"
+            android:exported="false"
+            android:label="Thêm Nhật Ký" />
+
+        <activity
+            android:name=".BlackHoleActivity"
+            android:exported="false"
+            android:label="Hố Đen" />
+
+        <activity
+            android:name=".GoalsActivity"
+            android:exported="false"
+            android:label="Mục Tiêu" />
+
+        <activity
+            android:name=".HealingStationActivity"
+            android:exported="false"
+            android:label="Trạm Giải Tỏa" />
+
+        <activity
+            android:name=".HealingRoomActivity"
+            android:exported="false"
+            android:label="Phòng Chữa Lành" />
+
+        <activity
+            android:name=".MindSorterActivity"
+            android:exported="false"
+            android:label="Máy Phân Loại" />
+
+        <activity
+            android:name=".PerspectiveFilterActivity"
+            android:exported="false"
+            android:label="Bộ Lọc Góc Nhìn" />
+
+        <activity
+            android:name=".EmotionWheelActivity"
+            android:exported="false"
+            android:label="Bánh Xe Cảm Xúc" />
+
+        <activity
+            android:name=".FailureRecordsActivity"
+            android:exported="false"
+            android:label="Hồ Sơ Thử Thách" />
+
+        <activity
+            android:name=".AddFailureActivity"
+            android:exported="false"
+            android:label="Thêm Thử Thách" />
+
+        <activity
+            android:name=".GalaxyActivity"
+            android:exported="false"
+            android:label="Thiên Hà Ký Ức" />
+
+        <activity
+            android:name=".ForgeRoomActivity"
+            android:exported="false"
+            android:label="Phòng Rèn" />
+
+        <activity
+            android:name=".BigFiveTestActivity"
+            android:exported="false"
+            android:label="Trắc Nghiệm Big Five" />
+
+        <activity
+            android:name=".PsychologicalQuizActivity"
+            android:exported="false"
+            android:label="Trắc Nghiệm Tâm Lý" />
+
+        <activity
+            android:name=".InsightRoomActivity"
+            android:exported="false"
+            android:label="Phòng Thấu Hiểu" />
+            
+    </application>
+
+</manifest>
